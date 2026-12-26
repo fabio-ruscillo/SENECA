@@ -6,7 +6,7 @@
 
 **SENECA** (**Se**lective State Space Models with Internal **Ne**ural **C**ellular **A**utomata) is a research project exploring nonlinear recurrent state dynamics for sequence modeling, state tracking, and latent reasoning.
 
-While standard selective state space models rely on linear state transitions, SENECA introduces local, nonlinear cellular dynamics directly inside the recurrent state. This enables the model to perform iterative computation directly in continuous latent space—without generating explicit textual reasoning chains or growing memory with reasoning depth.
+While standard selective state space models rely on linear state transitions, SENECA introduces local, nonlinear cellular dynamics directly inside the recurrent state. This enables the model to perform iterative computation directly in continuous latent space without generating explicit textual reasoning chains or growing memory with reasoning depth.
 
 ## Core Goals
 
